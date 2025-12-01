@@ -1,0 +1,5 @@
+{
+  "name": "LegalVis - Litigation Snapshot Generator",
+  "description": "Transforms legal text blocks into photorealistic financial charts with specific trend annotations using Gemini 2.5.",
+  "requestFramePermissions": []
+}
